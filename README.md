@@ -15,6 +15,8 @@ Ward-Beck Systems M471C, 1979|12. Wiki page: [M471C on WBSps.ca](https://wardbec
 
 **On the WBSps forum (2006|39 - 2014|47):** [1 topic](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [1 listing](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 ## Specifications
 
 From the technical data sheet: [1985 - M471C - Stereo Input Module.pdf](MANUALS/1985%20-%20M471C%20-%20Stereo%20Input%20Module.pdf) page 6 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
